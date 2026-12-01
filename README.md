@@ -1,5 +1,5 @@
 <h1 align="center">baldwin-sudo</h1>
-<h3 align="center">Computer Science Student &nbsp;·&nbsp; Systems &nbsp;·&nbsp; AI/ML &nbsp;·&nbsp; Low-Level Development</h3>
+<h3 align="center">Forward deployed engineer at Mirage Metrics</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/elmehdi%20kasmi"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/></a>
