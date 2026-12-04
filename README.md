@@ -17,6 +17,6 @@
 
 <br/>
 
-[LinkedIn](https://linkedin.com/in/elmehdi%20kasmi) · [Kaggle](https://www.kaggle.com/AshenOneBot1) · [Email](mailto:kasmimehdi561@gmail.com)
+[LinkedIn](https://linkedin.com/in/elmehdi%20kasmi) · [Email](mailto:kasmimehdi561@gmail.com)
 
 </div>
